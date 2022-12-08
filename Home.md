@@ -1,1 +1,1 @@
-Welcome to the MuralScan wiki!
+Please choose a topic from the sidebar.
